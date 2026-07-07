@@ -32,7 +32,7 @@
 ## 一、设置你的站点 URL（重要）
 
 所有 canonical / og:url / sitemap / JSON-LD 中的地址目前是占位符
-`https://nevaraeo.github.io/i4tools`。**部署前请改成你的真实地址**（不要带结尾斜杠）：
+`https://i4toolscn.github.io`。**部署前请改成你的真实地址**（不要带结尾斜杠）：
 
 ```bash
 # GitHub 项目页：https://<用户名>.github.io/<仓库名>
