@@ -32,5 +32,5 @@
 
 ## 链接
 
-- 首页与下载：https://i4toolc.github.io/i4tools/
+- 首页与下载：https://i4toolc.github.io/
 - 官方网站：https://www.i4.cn/
