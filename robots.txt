@@ -27,4 +27,4 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
-Sitemap: https://i4toolscn.github.io/sitemap.xml
+Sitemap: https://i4toolc.github.io/sitemap.xml
