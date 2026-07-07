@@ -1,0 +1,9 @@
+{
+  "devDependencies": {
+    "@napi-rs/canvas": "^1.0.2"
+  },
+  "scripts": {
+    "og": "node scripts/generate-og.mjs",
+    "set-url": "node scripts/set-url.mjs"
+  }
+}
