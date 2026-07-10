@@ -315,7 +315,7 @@ table.cmp tbody tr:last-child td { border-bottom: 0; }
 
 /* footer */
 .site-footer { background: #0d1526; color: #aeb9cc; padding: 60px 0 30px; font-size: 14.5px; }
-.foot-grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr; gap: 40px; }
+.foot-grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr 1fr; gap: 40px; }
 .foot-brand .brand { color: #fff; }
 .foot-brand .brand small { color: #7e8aa0; }
 .foot-brand p { margin-top: 16px; color: #8493aa; max-width: 320px; line-height: 1.7; font-size: 14px; }
